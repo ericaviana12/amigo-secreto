@@ -45,7 +45,7 @@ Uma aplicação web simples e interativa para realizar sorteios de amigo secreto
    <img src="img/todos-sorteados.png" alt="Todos os amigos foram sorteados" width="400"/>
 
 7. Reiniciar o amigo secreto <br>
-   <img src="img/pagina-inicial.png" alt="Reiniciar o amigo secreto" width="400"/>
+   <img src="img/reiniciar-amigo-secreto.png" alt="Reiniciar o amigo secreto" width="400"/>
 
 ## 📱 PWA (Progressive Web App)
 
