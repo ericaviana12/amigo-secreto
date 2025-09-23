@@ -26,25 +26,25 @@ Uma aplicação web simples e interativa para realizar sorteios de amigo secreto
 
 ## 📸 Demonstração
 
-1. Página inicial do site
+1. Página inicial do site <br>
    <img src="img/home.png" alt="Página inicial do site" width="400"/>
 
-2. Erro ao adicionar amigo secreto - campo vazio
+2. Erro ao adicionar amigo secreto - campo vazio <br>
    <img src="img/erro-adicionar-vazio.png" alt="Erro ao adicionar amigo secreto - campo vazio" width="400"/>
 
-3. Erro ao remover amigo secreto - lista vazia
+3. Erro ao remover amigo secreto - lista vazia <br>
    <img src="img/erro-remover-vazio.png" alt="Erro ao remover amigo secreto - lista vazia" width="400"/>
 
-4. Erro ao sortear amigo secreto - lista vazia
+4. Erro ao sortear amigo secreto - lista vazia <br>
    <img src="img/erro-sortear-vazio.png" alt="Erro ao sortear amigo secreto - lista vazia" width="400"/>
 
-5. Sorteio do amigo secreto da lista
+5. Sorteio do amigo secreto da lista <br>
    <img src="img/sorteio-amigo-secreto.png" alt="Sorteio do amigo secreto da lista" width="400"/>
 
-6. Todos os amigos foram sorteados
+6. Todos os amigos foram sorteados <br>
    <img src="img/todos-sorteados.png" alt="Todos os amigos foram sorteados" width="400"/>
 
-7. Reiniciar o amigo secreto
+7. Reiniciar o amigo secreto <br>
    <img src="img/pagina-inicial.png" alt="Reiniciar o amigo secreto" width="400"/>
 
 ## 📱 PWA (Progressive Web App)
